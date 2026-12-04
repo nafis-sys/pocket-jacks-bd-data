@@ -15,7 +15,6 @@
    "fitSkills": 90,
    "fitStaffing": 100,
    "fitBudget": 85,
-   "fitSoftware": 80,
    "fitPast": 85
   },
   {
@@ -34,7 +33,6 @@
    "fitSkills": 99,
    "fitStaffing": 90,
    "fitBudget": 100,
-   "fitSoftware": 80,
    "fitPast": 85
   },
   {
@@ -51,8 +49,6 @@
    "verify": true,
    "fitSkills": 85,
    "fitStaffing": 45,
-   "fitBudget": 60,
-   "fitSoftware": 70,
    "fitPast": 85
   },
   {
@@ -68,8 +64,6 @@
    "verify": true,
    "fitSkills": 85,
    "fitStaffing": 70,
-   "fitBudget": 60,
-   "fitSoftware": 75,
    "fitPast": 75
   },
   {
@@ -86,8 +80,6 @@
    "verify": true,
    "fitSkills": 80,
    "fitStaffing": 80,
-   "fitBudget": 60,
-   "fitSoftware": 65,
    "fitPast": 60
   },
   {
@@ -103,8 +95,6 @@
    "verify": true,
    "fitSkills": 85,
    "fitStaffing": 45,
-   "fitBudget": 60,
-   "fitSoftware": 75,
    "fitPast": 70
   },
   {
