@@ -95,5 +95,67 @@
   "winRate": 25,
   "avg": 50000
  },
+ "team": [
+  {
+   "name": "Jon",
+   "bases": [
+    {
+     "label": "Los Angeles, CA",
+     "lat": 34.05,
+     "lon": -118.24
+    }
+   ]
+  },
+  {
+   "name": "Nafis",
+   "bases": [
+    {
+     "label": "Jacksonville, FL",
+     "lat": 30.33,
+     "lon": -81.66
+    },
+    {
+     "label": "Delaware",
+     "lat": 39.16,
+     "lon": -75.52
+    },
+    {
+     "label": "Philadelphia, PA",
+     "lat": 39.95,
+     "lon": -75.17
+    }
+   ]
+  },
+  {
+   "name": "Germany",
+   "bases": [
+    {
+     "label": "Augusta, GA",
+     "lat": 33.47,
+     "lon": -81.97
+    }
+   ]
+  },
+  {
+   "name": "Donald",
+   "bases": [
+    {
+     "label": "Maryland",
+     "lat": 38.98,
+     "lon": -76.49
+    },
+    {
+     "label": "Washington, DC",
+     "lat": 38.91,
+     "lon": -77.04
+    },
+    {
+     "label": "Northern Virginia",
+     "lat": 38.88,
+     "lon": -77.1
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-03"
 }
