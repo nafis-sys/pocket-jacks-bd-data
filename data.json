@@ -82,12 +82,13 @@
    "city": "",
    "deadline": "2027-01-07",
    "name": "On-Call Construction Oversight",
-   "nextAction": "Verify solicitation, client and location",
+   "nextAction": "",
    "service": "Project Management",
    "state": "",
-   "status": "Under Review",
+   "status": "No Bid",
    "value": null,
-   "verify": true
+   "verify": true,
+   "lossReason": "Solicitation could not be located (Dec 3, 2026)"
   }
  ],
  "targets": {
