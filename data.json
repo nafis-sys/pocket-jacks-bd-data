@@ -1,0 +1,99 @@
+{
+ "opportunities": [
+  {
+   "id": "jul",
+   "city": "Jacksonville",
+   "client": "Jacksonville Urban League",
+   "deadline": "2026-12-03",
+   "name": "Jacksonville Urban League",
+   "service": "Owner's Rep",
+   "siteMode": "On-site",
+   "state": "FL",
+   "status": "Submitted",
+   "value": 45500,
+   "verify": false
+  },
+  {
+   "id": "wha-pd26001",
+   "city": "Wilmington",
+   "client": "WHA / DAHG",
+   "deadline": "2026-12-10",
+   "name": "WHA / DAHG – PD26001",
+   "service": "Owner's Rep",
+   "siteMode": "On-site",
+   "solNo": "PD26001",
+   "state": "DE",
+   "status": "Submitted",
+   "value": 120000,
+   "verify": false
+  },
+  {
+   "id": "us-army",
+   "city": "Galveston",
+   "client": "US Army",
+   "deadline": "2026-12-07",
+   "name": "US Army – Program Support",
+   "nextAction": "Verify solicitation and location",
+   "service": "Program Management",
+   "state": "TX",
+   "status": "Under Review",
+   "value": null,
+   "verify": true
+  },
+  {
+   "id": "pensacola-bay",
+   "city": "Pensacola",
+   "deadline": "2026-12-22",
+   "name": "Pensacola Bay Center",
+   "nextAction": "Verify solicitation",
+   "service": "Owner's Rep",
+   "state": "FL",
+   "status": "Under Review",
+   "value": null,
+   "verify": true
+  },
+  {
+   "id": "orlando-aviation",
+   "city": "Orlando",
+   "client": "Orlando Aviation Authority",
+   "deadline": "2027-01-05",
+   "name": "Orlando Aviation Authority",
+   "nextAction": "Verify solicitation",
+   "service": "Construction PM",
+   "state": "FL",
+   "status": "Under Review",
+   "value": null,
+   "verify": true
+  },
+  {
+   "id": "basalt-psf",
+   "city": "Basalt",
+   "deadline": "2027-01-06",
+   "name": "Basalt Public Services Facility",
+   "nextAction": "Verify solicitation",
+   "service": "Owner's Rep",
+   "state": "CO",
+   "status": "Under Review",
+   "value": null,
+   "verify": true
+  },
+  {
+   "id": "on-call-oversight",
+   "city": "",
+   "deadline": "2027-01-07",
+   "name": "On-Call Construction Oversight",
+   "nextAction": "Verify solicitation, client and location",
+   "service": "Project Management",
+   "state": "",
+   "status": "Under Review",
+   "value": null,
+   "verify": true
+  }
+ ],
+ "targets": {
+  "monthly": 6,
+  "winRate": 25,
+  "avg": 50000
+ },
+ "updated": "2026-12-03"
+}
