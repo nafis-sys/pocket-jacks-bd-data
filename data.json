@@ -117,6 +117,36 @@
    "prebid": "2026-12-11",
    "link": "https://arlingtontx.bonfirehub.com/projects",
    "fitScore": 80
+  },
+  {
+   "id": "pea-built-to-last",
+   "name": "Philadelphia Energy Authority – Built to Last",
+   "client": "Philadelphia Energy Authority",
+   "city": "Philadelphia",
+   "state": "PA",
+   "siteMode": "On-site",
+   "service": "Project Management",
+   "value": null,
+   "status": "Identified",
+   "verify": true,
+   "link": "https://philaenergy.org/public_bids/pea-request-for-proposals-retrofit-management-service-providers-for-the-built-to-last-program/",
+   "nextAction": "Rolling. Responses were requested by Oct 9, 2026; confirm with PEA whether late responses are still accepted for retrofit management (intake, assessment, construction management).",
+   "fitSkills": 90,
+   "fitStaffing": 100
+  },
+  {
+   "id": "phl-eam-consulting",
+   "name": "Philadelphia International Airport – Enterprise Asset Management Consulting",
+   "client": "Philadelphia International Airport",
+   "city": "Philadelphia",
+   "state": "PA",
+   "service": "Consulting",
+   "value": null,
+   "status": "Identified",
+   "verify": true,
+   "link": "https://www.phl.org/transform/jobs-opportunities",
+   "nextAction": "Q4 2026 forecast, no release date yet. Watch the City eContracts portal and phl.org.",
+   "fitStaffing": 100
   }
  ],
  "targets": {
