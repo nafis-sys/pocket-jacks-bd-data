@@ -4,7 +4,7 @@
    "id": "jul",
    "city": "Jacksonville",
    "client": "Jacksonville Urban League",
-   "deadline": "2026-12-03",
+   "deadline": "2026-12-01",
    "name": "Jacksonville Urban League",
    "service": "Owner's Rep",
    "siteMode": "On-site",
@@ -15,7 +15,10 @@
    "fitSkills": 90,
    "fitStaffing": 100,
    "fitBudget": 85,
-   "fitPast": 85
+   "fitPast": 85,
+   "published": "2026-10-29",
+   "link": "https://www.noticeregistry.com/florida/notice/bid-notice-jacksonville-11730945",
+   "nextAction": "Awaiting decision. RFP for project management services, Community & Veterans Empowerment Center; contract not to exceed $50,000."
   },
   {
    "id": "wha-pd26001",
