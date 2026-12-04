@@ -11,7 +11,12 @@
    "state": "FL",
    "status": "Submitted",
    "value": 45500,
-   "verify": false
+   "verify": false,
+   "fitSkills": 90,
+   "fitStaffing": 100,
+   "fitBudget": 85,
+   "fitSoftware": 80,
+   "fitPast": 85
   },
   {
    "id": "wha-pd26001",
@@ -25,7 +30,12 @@
    "state": "DE",
    "status": "Submitted",
    "value": 120000,
-   "verify": false
+   "verify": false,
+   "fitSkills": 90,
+   "fitStaffing": 90,
+   "fitBudget": 80,
+   "fitSoftware": 80,
+   "fitPast": 85
   },
   {
    "id": "us-army",
@@ -38,7 +48,12 @@
    "state": "TX",
    "status": "Under Review",
    "value": null,
-   "verify": true
+   "verify": true,
+   "fitSkills": 85,
+   "fitStaffing": 45,
+   "fitBudget": 60,
+   "fitSoftware": 70,
+   "fitPast": 85
   },
   {
    "id": "pensacola-bay",
@@ -50,7 +65,12 @@
    "state": "FL",
    "status": "Under Review",
    "value": null,
-   "verify": true
+   "verify": true,
+   "fitSkills": 85,
+   "fitStaffing": 70,
+   "fitBudget": 60,
+   "fitSoftware": 75,
+   "fitPast": 75
   },
   {
    "id": "orlando-aviation",
@@ -63,7 +83,12 @@
    "state": "FL",
    "status": "Under Review",
    "value": null,
-   "verify": true
+   "verify": true,
+   "fitSkills": 80,
+   "fitStaffing": 80,
+   "fitBudget": 60,
+   "fitSoftware": 65,
+   "fitPast": 60
   },
   {
    "id": "basalt-psf",
@@ -75,7 +100,12 @@
    "state": "CO",
    "status": "Under Review",
    "value": null,
-   "verify": true
+   "verify": true,
+   "fitSkills": 85,
+   "fitStaffing": 45,
+   "fitBudget": 60,
+   "fitSoftware": 75,
+   "fitPast": 70
   },
   {
    "id": "on-call-oversight",
