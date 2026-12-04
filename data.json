@@ -79,15 +79,23 @@
   },
   {
    "id": "on-call-oversight",
-   "city": "",
+   "city": "Arlington",
    "deadline": "2027-01-07",
-   "name": "On-Call Construction Oversight",
-   "nextAction": "Verify solicitation, client and location",
+   "name": "City of Arlington – Project Management Services",
+   "nextAction": "Download full RFP from Bonfire (search 27-0065). Questions due Dec 17. Up to 3-year annual requirements contract. Preliminary GO.",
    "service": "Project Management",
-   "state": "",
+   "state": "TX",
    "status": "Under Review",
    "value": null,
-   "verify": true
+   "verify": false,
+   "solNo": "27-0065",
+   "client": "City of Arlington",
+   "lat": 32.74,
+   "lon": -97.11,
+   "siteMode": "On-site",
+   "published": "2026-12-02",
+   "prebid": "2026-12-11",
+   "link": "https://arlingtontx.bonfirehub.com/projects"
   }
  ],
  "targets": {
