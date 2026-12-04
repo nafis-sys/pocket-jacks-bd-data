@@ -95,7 +95,8 @@
    "siteMode": "On-site",
    "published": "2026-12-02",
    "prebid": "2026-12-11",
-   "link": "https://arlingtontx.bonfirehub.com/projects"
+   "link": "https://arlingtontx.bonfirehub.com/projects",
+   "fitScore": 80
   }
  ],
  "targets": {
