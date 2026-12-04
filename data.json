@@ -33,7 +33,7 @@
    "verify": false,
    "fitSkills": 90,
    "fitStaffing": 90,
-   "fitBudget": 80,
+   "fitBudget": 100,
    "fitSoftware": 80,
    "fitPast": 85
   },
