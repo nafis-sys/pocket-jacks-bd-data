@@ -18,7 +18,7 @@
    "fitPast": 85,
    "published": "2026-10-29",
    "link": "https://www.noticeregistry.com/florida/notice/bid-notice-jacksonville-11730945",
-   "nextAction": "Awaiting decision. RFP for project management services, Community & Veterans Empowerment Center; contract not to exceed $50,000."
+   "nextAction": "Awaiting decision; Nafis expects an answer Fri Dec 18 to Tue Dec 22, 2026. RFP for project management services, Community & Veterans Empowerment Center; contract not to exceed $50,000."
   },
   {
    "id": "wha-pd26001",
@@ -36,7 +36,8 @@
    "fitSkills": 99,
    "fitStaffing": 90,
    "fitBudget": 100,
-   "fitPast": 85
+   "fitPast": 85,
+   "nextAction": "Submitted Dec 10, 2026 (bid price $114,000 year 1). Decision expected before the week of Dec 21, 2026."
   },
   {
    "id": "us-army",
@@ -150,6 +151,131 @@
    "link": "https://www.phl.org/transform/jobs-opportunities",
    "nextAction": "Q4 2026 forecast, no release date yet. Watch the City eContracts portal and phl.org.",
    "fitStaffing": 100
+  },
+  {
+   "id": "jf-build",
+   "name": "JF Build – PMO retainer",
+   "client": "JF Build",
+   "city": "Jacksonville",
+   "state": "FL",
+   "service": "Fractional PMO",
+   "value": 30000,
+   "award": 30000,
+   "status": "Won",
+   "verify": false,
+   "pm": "Nafis",
+   "nextAction": "$2,500/month retainer ($30,000 a year). Confirm 2027 start date and signed SLA."
+  },
+  {
+   "id": "de-dcci",
+   "name": "Delaware Commercial Corridor Grant & Financing Program Administration",
+   "solNo": "STA26102-DCCI2.0",
+   "client": "Delaware Division of Small Business",
+   "city": "New Castle County",
+   "state": "DE",
+   "lat": 39.68,
+   "lon": -75.65,
+   "service": "Program Management",
+   "value": null,
+   "status": "Identified",
+   "verify": false,
+   "pm": "Nafis",
+   "deadline": "2027-01-07",
+   "link": "https://contracts.delaware.gov/Bids/Details/9412",
+   "nextAction": "Read RFP and decide go/no-go by Dec 23. $4.5M program, 3 awards (one per county), 1 yr + two options; admin fee share unknown. Likely needs a lender/CDFI partner. Mail or hand delivery to Dover."
+  },
+  {
+   "id": "ga-doas-swc",
+   "name": "Georgia DOAS Statewide Contract – Management Consulting Services",
+   "solNo": "SWC-eRFP-00029-2027",
+   "client": "Georgia Dept. of Administrative Services",
+   "city": "Atlanta",
+   "state": "GA",
+   "lat": 33.75,
+   "lon": -84.39,
+   "service": "Consulting",
+   "value": null,
+   "status": "Identified",
+   "verify": true,
+   "pm": "Germany",
+   "deadline": "2027-01-04",
+   "link": "https://ssl.doas.state.ga.us/gpr/eventDetails?eSourceNumber=SWC-eRFP-00029-2027&sourceSystemType=jag",
+   "nextAction": "Statewide contract any GA agency can buy from (incl. Augusta area). Due date listed as Jan 4, 2027 (was Dec 21); confirm on Team Georgia Marketplace."
+  },
+  {
+   "id": "pa-dgs-consulting-itq",
+   "name": "Pennsylvania DGS – Consulting Services ITQ",
+   "solNo": "4400035343",
+   "client": "PA Dept. of General Services",
+   "city": "Harrisburg",
+   "state": "PA",
+   "lat": 40.27,
+   "lon": -76.88,
+   "service": "Consulting",
+   "value": null,
+   "status": "Identified",
+   "verify": true,
+   "pm": "Nafis",
+   "link": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=4400035343",
+   "nextAction": "Rolling qualification list open to 2032. Apply to get on the state consulting contract; agencies then issue RFQs to qualified firms."
+  },
+  {
+   "id": "augusta-ha",
+   "name": "Augusta Housing Authority – Redevelopment owner's rep (prospect)",
+   "client": "Augusta Housing Authority",
+   "city": "Augusta",
+   "state": "GA",
+   "service": "Owner's Rep",
+   "value": null,
+   "status": "Identified",
+   "verify": true,
+   "pm": "Germany",
+   "nextAction": "No open RFP. AHA plans RAD conversions and Dogwood Terrace / South Turpin Hill redevelopment. Germany to meet the development director and get on the vendor list."
+  },
+  {
+   "id": "mcps-owner-rep",
+   "name": "Montgomery County Public Schools – Owner's Rep Services (annual RFQ)",
+   "solNo": "DPC5000.1",
+   "client": "Montgomery County Public Schools",
+   "city": "Rockville",
+   "state": "MD",
+   "service": "Owner's Rep",
+   "value": null,
+   "status": "Identified",
+   "verify": true,
+   "pm": "Donald",
+   "link": "https://www.montgomeryschoolsmd.org/siteassets/district/departments/facilities/construction/rfq---owner-rep-services-fy27.pdf",
+   "nextAction": "FY27 RFQ closed Sep 30, 2026. Watch for the FY28 cycle (about Sep 2027); register as a vendor now and ask who was selected."
+  },
+  {
+   "id": "pha-p005528",
+   "name": "Philadelphia Housing Authority – Management Consulting",
+   "solNo": "P-005528",
+   "client": "Philadelphia Housing Authority",
+   "city": "Philadelphia",
+   "state": "PA",
+   "service": "Consulting",
+   "value": null,
+   "status": "No Bid",
+   "verify": false,
+   "deadline": "2026-12-11",
+   "nextAction": "No bid Dec 9: needs 3 past-performance surveys from Pocket Jacks' own clients. Drafts kept for reuse."
+  },
+  {
+   "id": "nbha-hcv",
+   "name": "New Britain Housing Authority – HCV Oversight",
+   "solNo": "NBHA-RFP-2026-HPOOMCS",
+   "client": "New Britain Housing Authority",
+   "city": "New Britain",
+   "state": "CT",
+   "lat": 41.66,
+   "lon": -72.78,
+   "service": "Program Management",
+   "value": 250000,
+   "status": "No Bid",
+   "verify": false,
+   "deadline": "2026-12-18",
+   "nextAction": "No bid Dec 9: no HCV track record, onsite CT lead required."
   }
  ],
  "targets": {
@@ -224,5 +350,5 @@
    }
   ]
  },
- "updated": "2026-12-03"
+ "updated": "2026-12-17"
 }
