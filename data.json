@@ -31,7 +31,7 @@
    "solNo": "PD26001",
    "state": "DE",
    "status": "Submitted",
-   "value": 120000,
+   "value": 114000,
    "verify": false,
    "fitSkills": 99,
    "fitStaffing": 90,
@@ -197,7 +197,7 @@
    "value": null,
    "status": "Identified",
    "verify": true,
-   "pm": "Germany",
+   "pm": "Altoney Germany",
    "deadline": "2027-01-04",
    "link": "https://ssl.doas.state.ga.us/gpr/eventDetails?eSourceNumber=SWC-eRFP-00029-2027&sourceSystemType=jag",
    "nextAction": "Statewide contract any GA agency can buy from (incl. Augusta area). Due date listed as Jan 4, 2027 (was Dec 21); confirm on Team Georgia Marketplace."
@@ -229,7 +229,7 @@
    "value": null,
    "status": "Identified",
    "verify": true,
-   "pm": "Germany",
+   "pm": "Altoney Germany",
    "nextAction": "No open RFP. AHA plans RAD conversions and Dogwood Terrace / South Turpin Hill redevelopment. Germany to meet the development director and get on the vendor list."
   },
   {
@@ -319,7 +319,7 @@
     ]
    },
    {
-    "name": "Germany",
+    "name": "Altoney Germany",
     "bases": [
      {
       "label": "Augusta, GA",
