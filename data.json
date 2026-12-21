@@ -414,6 +414,19 @@
    "pm": "Nafis",
    "link": "https://www.phila.gov/media/20261002165619/Final-Fall-2026-Procurement-Forecast.pdf",
    "nextAction": "Forecast: Winter 2027, [amount withheld]. Watch PHLContracts. Also check Parks Project Coordination & Mgmt and DHCD concierge contracts (may be posted)."
+  },
+  {
+   "id": "kipp-dc",
+   "name": "KIPP DC",
+   "client": "KIPP DC",
+   "city": "Washington",
+   "state": "DC",
+   "lat": 38.9,
+   "lon": -77.03,
+   "status": "No Bid",
+   "verify": true,
+   "pm": "Donald",
+   "nextAction": "Donald passed on this bid (per Nafis, Dec 21, 2026). Solicitation, scope and dates to be added."
   }
  ],
  "team": {
@@ -483,5 +496,5 @@
    }
   ]
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-21"
 }
