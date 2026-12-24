@@ -497,6 +497,24 @@
    "deadline": "2027-01-22",
    "link": "https://procurement.opengov.com/portal/dc/projects/335917",
    "nextAction": "No Bid (Nafis, Dec 23): senior PMs and PMs need experience on building projects over [amount withheld] (C.5.1.1); the lead also needs five completed projects, three owner evaluations and two client letters per key person. Packet in project files, dc-dgs-pm-services."
+  },
+  {
+   "id": "invest-atl-consulting-pool",
+   "name": "Invest Atlanta – Consulting Services Vendor Pool (RFQC)",
+   "solNo": "PE-66789-NONST-2027-000000023",
+   "client": "Invest Atlanta (Atlanta Development Authority)",
+   "city": "Atlanta",
+   "state": "GA",
+   "lat": 33.75,
+   "lon": -84.39,
+   "service": "Consulting",
+   "siteMode": "Hybrid",
+   "status": "No Bid",
+   "verify": false,
+   "pm": "Altoney Germany",
+   "deadline": "2027-01-08",
+   "link": "https://www.investatlanta.com/about-us/invest-atlanta-rfps",
+   "nextAction": "No Bid (Nafis, Dec 23)."
   }
  ],
  "team": {
