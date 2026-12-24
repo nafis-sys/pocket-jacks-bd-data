@@ -323,12 +323,12 @@
    "lon": -84.23,
    "service": "Technology / Process Support",
    "siteMode": "Hybrid",
-   "status": "Identified",
+   "status": "No Bid",
    "verify": true,
    "pm": "Altoney Germany",
    "deadline": "2027-01-21",
    "link": "https://ssl.doas.state.ga.us/gpr/eventDetails?eSourceNumber=PE-64410-NONST-2027-000000158&sourceSystemType=gpr20",
-   "nextAction": "Process improvement on purchasing and payables. Pull RFP and check reference rule."
+   "nextAction": "No Bid (Nafis, Dec 23): three written reference letters are mandatory and the corporate past performance rules add risk. Keep the draft as a reusable template for future procurement consulting bids."
   },
   {
    "id": "navair-pmx201",
@@ -548,5 +548,5 @@
    }
   ]
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }
