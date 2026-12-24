@@ -479,6 +479,24 @@
    "deadline": "2026-12-24",
    "link": "https://bidscopeai.com/opportunities/08c48254-9e04-4322-a49e-d0019abda88a",
    "nextAction": "Hold (international watch): confirm U.S. firm eligibility, cutoff and remote delivery. Medical assessment specialization."
+  },
+  {
+   "id": "dc-dgs-pm-services",
+   "name": "DC DGS – Project Management Services for Capital Construction (DCAM-27-CS-RFP-0002)",
+   "solNo": "DCAM-27-CS-RFP-0002",
+   "client": "DC Department of General Services",
+   "city": "Washington",
+   "state": "DC",
+   "lat": 38.9,
+   "lon": -77.04,
+   "service": "Construction Project Management",
+   "siteMode": "Hybrid",
+   "status": "No Bid",
+   "verify": false,
+   "pm": "Donald",
+   "deadline": "2027-01-22",
+   "link": "https://procurement.opengov.com/portal/dc/projects/335917",
+   "nextAction": "No Bid (Nafis, Dec 23): senior PMs and PMs need experience on building projects over [amount withheld] (C.5.1.1); the lead also needs five completed projects, three owner evaluations and two client letters per key person. Packet in project files, dc-dgs-pm-services."
   }
  ],
  "team": {
