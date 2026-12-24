@@ -17,7 +17,7 @@
    "fitPast": 85,
    "published": "2026-10-29",
    "link": "https://www.noticeregistry.com/florida/notice/bid-notice-jacksonville-11730945",
-   "nextAction": "Awaiting decision; Nafis expects an answer Fri Dec 18 to Tue Dec 22, 2026. RFP for project management services, Community & Veterans Empowerment Center; contract not to exceed [amount withheld]."
+   "nextAction": "Awaiting decision; Nafis expects an answer Fri Dec 18 to Tue Dec 22, 2026. RFP for project management services, Community & Veterans Empowerment Center; contract not to exceed [amount withheld]. Interview reported; check for committee decision."
   },
   {
    "id": "wha-pd26001",
@@ -182,12 +182,12 @@
    "lat": 33.75,
    "lon": -84.39,
    "service": "Consulting",
-   "status": "Identified",
-   "verify": true,
+   "status": "No Bid",
+   "verify": false,
    "pm": "Altoney Germany",
    "deadline": "2027-01-04",
    "link": "https://ssl.doas.state.ga.us/gpr/eventDetails?eSourceNumber=SWC-eRFP-00029-2027&sourceSystemType=jag",
-   "nextAction": "Statewide contract any GA agency can buy from (incl. Augusta area). Due date listed as Jan 4, 2027 (was Dec 21); confirm on Team Georgia Marketplace."
+   "nextAction": "No bid: Nafis passed (bid tracker, Dec 2026)."
   },
   {
    "id": "pa-dgs-consulting-itq",
@@ -199,11 +199,11 @@
    "lat": 40.27,
    "lon": -76.88,
    "service": "Consulting",
-   "status": "Identified",
+   "status": "Under Review",
    "verify": true,
    "pm": "Nafis",
    "link": "https://www.emarketplace.state.pa.us/Solicitations.aspx?SID=4400035343",
-   "nextAction": "Rolling qualification list open to 2032. Apply to get on the state consulting contract; agencies then issue RFQs to qualified firms."
+   "nextAction": "Screen: identify the active consulting category and qualification rules; confirm a specific opportunity before drafting."
   },
   {
    "id": "augusta-ha",
@@ -269,12 +269,13 @@
    "lon": -84.16,
    "service": "Owner's Rep",
    "siteMode": "On-site",
-   "status": "Identified",
+   "status": "Under Review",
    "verify": true,
    "pm": "Altoney Germany",
    "deadline": "2027-01-05",
-   "link": "https://fundinglandscape.com/opportunity/cmwpd5o2h0016l808efi0z3as",
-   "nextAction": "Paper response due Jan 5, 12 PM; mail by Dec 30. Owner's rep for school additions (needs assessment, budget, A/E and GC hiring, 18-24 mo oversight). Outside Augusta 60-mi radius. Confirm reference rule."
+   "link": "https://pur.doas.ga.gov/gpr/eventDetails?eSourceNumber=PE-55185-NONST-2027-000000005&sourceSystemType=gpr20",
+   "nextAction": "Hold: buyer requires prior Georgia school renovation/expansion oversight with references from the past 3 years. Verify school experience and latest addendum; confirm onsite coverage. Due Jan 5, noon.",
+   "solNo": "PE-55185-NONST-2027-000000005"
   },
   {
    "id": "atl-adid-capital-pm",
@@ -286,29 +287,30 @@
    "lon": -84.39,
    "service": "Program Management",
    "siteMode": "On-site",
-   "status": "Identified",
-   "verify": true,
+   "status": "No Bid",
+   "verify": false,
    "pm": "Altoney Germany",
    "deadline": "2027-01-11",
    "link": "https://ssl.doas.state.ga.us/gpr/eventDetails?eSourceNumber=PE-66200-NONST-2027-000000004&sourceSystemType=gpr20",
-   "nextAction": "Closest fit to core PMO offer. Georgia registry now lists Jan 11, 2027 (was Dec 23). Pull scope from the registry."
+   "nextAction": "No bid (bid tracker, Dec 2026): outside teaming paused; transportation field oversight and three comparable projects required."
   },
   {
    "id": "ocean-nj-mgmt-consultant",
-   "name": "Township of Ocean, NJ – Management Consultant Service",
-   "client": "Township of Ocean",
-   "city": "Ocean Township",
+   "name": "Plumsted Township, NJ – Management Consultant 26-06",
+   "client": "Plumsted Township",
+   "city": "Plumsted Township",
    "state": "NJ",
-   "lat": 40.25,
-   "lon": -74.03,
+   "lat": 40.06,
+   "lon": -74.49,
    "service": "Consulting",
    "siteMode": "Hybrid",
-   "status": "Identified",
+   "status": "Under Review",
    "verify": true,
    "pm": "Nafis",
    "deadline": "2027-01-13",
-   "link": "https://www.rfpmart.com/1206523-usa-ocean-new-jersey-management-consultant-service-rfp.html",
-   "nextAction": "Staffing, workflow and internal-controls review of every department; hours priced per task. Questions due Jan 5. Found via aggregator: confirm on township site."
+   "link": "https://www.bidnetdirect.com/plumstedtownship",
+   "nextAction": "Conditional No Bid (Nafis, Dec 23): Section 7 requires a team member with an approved NJ municipal certification (QPA, CMFO, CPWM, RMC or other DLGS-approved). PMP alone does not qualify. Bid only if we add a certified team member. Questions due Jan 5; due Jan 13, 10:30 AM.",
+   "solNo": "26-06"
   },
   {
    "id": "dekalb-boe-p2p",
@@ -321,12 +323,12 @@
    "lon": -84.23,
    "service": "Technology / Process Support",
    "siteMode": "Hybrid",
-   "status": "Identified",
+   "status": "No Bid",
    "verify": true,
    "pm": "Altoney Germany",
    "deadline": "2027-01-21",
    "link": "https://ssl.doas.state.ga.us/gpr/eventDetails?eSourceNumber=PE-64410-NONST-2027-000000158&sourceSystemType=gpr20",
-   "nextAction": "Process improvement on purchasing and payables. Pull RFP and check reference rule."
+   "nextAction": "No Bid (Nafis, Dec 23): three written reference letters are mandatory and the corporate past performance rules add risk. Keep the draft as a reusable template for future procurement consulting bids."
   },
   {
    "id": "navair-pmx201",
@@ -357,12 +359,12 @@
    "lon": -81.66,
    "service": "Program Management",
    "siteMode": "On-site",
-   "status": "Identified",
+   "status": "Under Review",
    "verify": true,
    "pm": "Nafis",
    "deadline": "2026-12-28",
    "link": "https://bidscopeai.com/opportunities/2737ad48-1879-44db-ae21-74b94cbbece8",
-   "nextAction": "Check first: may be a grant to shelter providers, not a consulting contract."
+   "nextAction": "Hold, under WING Workforce: public agency or nonprofit prime, so Pocket Jacks is a no-bid as prime. WING eligibility review: verify shelter experience, family placements, financial controls, bonding, and the latest 1Cloud amendment."
   },
   {
    "id": "drjtbc-cm-794a-790a",
@@ -427,6 +429,92 @@
    "verify": true,
    "pm": "Donald",
    "nextAction": "Donald passed on this bid (per Nafis, Dec 21, 2026). Solicitation, scope and dates to be added."
+  },
+  {
+   "id": "columbus-oh-034238",
+   "name": "Columbus, OH – Organizational Capacity and Future Readiness Study",
+   "solNo": "034238",
+   "client": "City of Columbus",
+   "city": "Columbus",
+   "state": "OH",
+   "lat": 39.96,
+   "lon": -83.0,
+   "service": "Consulting",
+   "status": "No Bid",
+   "verify": true,
+   "pm": "Nafis",
+   "deadline": "2027-01-15",
+   "link": "https://columbus.bonfirehub.com/opportunities/267047",
+   "nextAction": "No Bid (Nafis, Dec 23): a large citywide study is not the kind of work Pocket Jacks thrives in for its first year."
+  },
+  {
+   "id": "hud-232-app-h-2027-082",
+   "name": "HUD FHA Section 232 Risk Mitigation Framework Consulting (sources sought)",
+   "solNo": "APP-H-2027-082",
+   "client": "HUD",
+   "city": "Washington",
+   "state": "DC",
+   "lat": 38.88,
+   "lon": -77.02,
+   "service": "Consulting",
+   "status": "No Bid",
+   "verify": false,
+   "deadline": "2027-01-04",
+   "link": "https://govtribe.com/opportunity/federal-contract-opportunity/232-risk-mitigation-framework-consulting-services-apph2027082",
+   "nextAction": "No bid: healthcare facility and mortgage risk specialization. Recorded for federal market research."
+  },
+  {
+   "id": "mcc-canada-consulting",
+   "name": "Medical Council of Canada – Business and Product Development Consulting",
+   "client": "Medical Council of Canada",
+   "city": "Ottawa",
+   "state": "ON",
+   "lat": 45.42,
+   "lon": -75.7,
+   "service": "Consulting",
+   "siteMode": "Remote",
+   "status": "Under Review",
+   "verify": true,
+   "pm": "Nafis",
+   "deadline": "2026-12-24",
+   "link": "https://bidscopeai.com/opportunities/08c48254-9e04-4322-a49e-d0019abda88a",
+   "nextAction": "Hold (international watch): confirm U.S. firm eligibility, cutoff and remote delivery. Medical assessment specialization."
+  },
+  {
+   "id": "dc-dgs-pm-services",
+   "name": "DC DGS – Project Management Services for Capital Construction (DCAM-27-CS-RFP-0002)",
+   "solNo": "DCAM-27-CS-RFP-0002",
+   "client": "DC Department of General Services",
+   "city": "Washington",
+   "state": "DC",
+   "lat": 38.9,
+   "lon": -77.04,
+   "service": "Construction Project Management",
+   "siteMode": "Hybrid",
+   "status": "No Bid",
+   "verify": false,
+   "pm": "Donald",
+   "deadline": "2027-01-22",
+   "link": "https://procurement.opengov.com/portal/dc/projects/335917",
+   "nextAction": "No Bid (Nafis, Dec 23): senior PMs and PMs need experience on building projects over [amount withheld] (C.5.1.1); the lead also needs five completed projects, three owner evaluations and two client letters per key person. Packet in project files, dc-dgs-pm-services."
+  },
+  {
+   "id": "invest-atl-consulting-pool",
+   "name": "Invest Atlanta – Consulting Services Vendor Pool (RFQC)",
+   "solNo": "PE-66789-NONST-2027-000000023",
+   "client": "Invest Atlanta (Atlanta Development Authority)",
+   "city": "Atlanta",
+   "state": "GA",
+   "lat": 33.75,
+   "lon": -84.39,
+   "service": "Consulting",
+   "siteMode": "Hybrid",
+   "status": "No Bid",
+   "verify": false,
+   "pm": "Altoney Germany",
+   "deadline": "2027-01-08",
+   "link": "https://www.investatlanta.com/about-us/invest-atlanta-rfps",
+   "nextAction": "No Bid (Nafis, Dec 23)."
   }
  ],
  "team": {
@@ -496,5 +584,5 @@
    }
   ]
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }
