@@ -96,6 +96,22 @@
    "fitPast": 70
   },
   {
+   "id": "famu-procurement-itn",
+   "name": "Florida A&M University – Procurement Transformation Consulting (ITN)",
+   "client": "Florida A&M University",
+   "city": "Tallahassee",
+   "state": "FL",
+   "lat": 30.43,
+   "lon": -84.29,
+   "service": "Management Consulting / Procurement",
+   "status": "Pursuing",
+   "verify": false,
+   "pm": "Nafis",
+   "deadline": "2027-03-02",
+   "link": "https://www.famu.edu/administration/division-of-finance-and-administration/office-of-operational-effectiveness-and-procurement-services/solicitations.php",
+   "nextAction": "Proposal drafted, pending internal review and approval (not submitted). Internal final draft due Feb 16, 2027; 14-day buffer before the Mar 2 deadline. Technical and financial proposals, ITN and mandatory forms sent to Donald and Jon. Proposed bid [amount withheld]."
+  },
+  {
    "id": "on-call-oversight",
    "city": "Arlington",
    "deadline": "2027-01-07",
@@ -496,5 +512,5 @@
    }
   ]
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-27"
 }
