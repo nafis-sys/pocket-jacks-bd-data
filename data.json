@@ -96,6 +96,40 @@
    "fitPast": 70
   },
   {
+   "id": "famu-procurement-itn",
+   "name": "Florida A&M University – Procurement Transformation Consulting (ITN)",
+   "client": "Florida A&M University",
+   "city": "Tallahassee",
+   "state": "FL",
+   "lat": 30.43,
+   "lon": -84.29,
+   "service": "Management Consulting / Procurement",
+   "status": "Pursuing",
+   "verify": false,
+   "pm": "Nafis",
+   "deadline": "2027-03-02",
+   "link": "https://www.famu.edu/administration/division-of-finance-and-administration/office-of-operational-effectiveness-and-procurement-services/solicitations.php",
+   "nextAction": "Proposal drafted, pending internal review and approval (not submitted). Internal final draft due Feb 16, 2027; 14-day buffer before the Mar 2 deadline. Technical and financial proposals, ITN and mandatory forms sent to Donald and Jon. Proposed bid [amount withheld]."
+  },
+  {
+   "id": "fsu-recmib-pm",
+   "name": "Florida State University – RECMIB Project Management (QQ 6878-2)",
+   "solNo": "QQ 6878-2",
+   "client": "Florida State University",
+   "city": "Tallahassee",
+   "state": "FL",
+   "lat": 30.44,
+   "lon": -84.3,
+   "service": "Project Management",
+   "status": "Submitted",
+   "verify": false,
+   "pm": "Nafis",
+   "deadline": "2027-01-19",
+   "link": "https://civiciq.com/public-rfp/florida-state-university-recmib-project-management-quick-quote-qq-6878-2-2026",
+   "submitted": "2026-12-25",
+   "nextAction": "Submitted Dec 25, 2026 via FSU SpearMart (two confirmations, latest 10:56 AM ET). Awaiting decision; quotes close Jan 19, 2027. Proposed bid [amount withheld]."
+  },
+  {
    "id": "on-call-oversight",
    "city": "Arlington",
    "deadline": "2027-01-07",
@@ -496,5 +530,5 @@
    }
   ]
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-27"
 }
