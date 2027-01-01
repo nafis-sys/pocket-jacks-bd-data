@@ -9,7 +9,7 @@
    "service": "Owner's Rep",
    "siteMode": "On-site",
    "state": "FL",
-   "status": "Submitted",
+   "status": "Lost",
    "verify": false,
    "fitSkills": 90,
    "fitStaffing": 100,
@@ -17,7 +17,7 @@
    "fitPast": 85,
    "published": "2026-10-29",
    "link": "https://www.noticeregistry.com/florida/notice/bid-notice-jacksonville-11730945",
-   "nextAction": "Awaiting decision; Nafis expects an answer Fri Dec 18 to Tue Dec 22, 2026. RFP for project management services, Community & Veterans Empowerment Center; contract not to exceed [amount withheld]."
+   "nextAction": "Not awarded (confirmed by Nafis, Jan 1, 2027). Ask for a debrief and the evaluation scores."
   },
   {
    "id": "wha-pd26001",
@@ -530,5 +530,5 @@
    }
   ]
  },
- "updated": "2026-12-27"
+ "updated": "2027-01-01"
 }
