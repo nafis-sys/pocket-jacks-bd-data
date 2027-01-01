@@ -127,7 +127,7 @@
      "The City of Wilmington also plans to use the building as a day center. People without housing will be able to come in out of the weather, take care of basic needs, and meet with someone who can connect them to care and services."
     ],
     [
-     "What we do",
+     "What Pocket Jacks does",
      "Pocket Jacks provides project management for JF Build, the general contractor. We run the schedule, line up the trades, track costs and changes, coordinate inspections, and keep everyone working from the same plan."
     ],
     [
@@ -159,11 +159,11 @@
    "status": "Project in progress",
    "place": "Wilmington, Delaware",
    "t": "WING Workforce: building a path from first day to skilled worker",
-   "sum": "Pocket Jacks is helping a local nonprofit design a curriculum that takes people with little or no experience and prepares them for skilled jobs.",
+   "sum": "Pocket Jacks brought a nonprofit, a construction contractor and a virtual reality vendor together to build an 8-week program that takes people from unskilled to skilled.",
    "photos": [
     {
      "src": "wing-vr-practice",
-     "cap": "Practicing in a VR headset while a teammate takes notes"
+     "cap": "The construction contractor grades a student during VR training"
     },
     {
      "g": "Training with virtual reality",
@@ -178,31 +178,27 @@
     {
      "g": "Training with virtual reality",
      "src": "wing-vr-controllers",
-     "cap": "Getting used to the headset and hand controllers"
-    },
-    {
-     "g": "Training with virtual reality",
-     "src": "wing-vr-post",
-     "cap": "WING Workforce's post about its VR training"
+     "cap": "The construction contractor scoring a student's performance"
     }
    ],
    "body": [
     [
      "What it is",
-     "WING Workforce is a nonprofit that helps people build skills and find work. Together we're designing a curriculum that takes someone from little or no experience, through training, and into the workforce as a skilled worker."
+     "WING Workforce is a nonprofit that helps people build skills and find work. Its 8-week training program takes someone with little or no experience and prepares them to join the workforce as a skilled worker."
     ],
     [
      "Who it helps",
      "People who are ready to work but haven't had the chance to learn a skill. It also helps employers, who need workers they can count on from the first day."
     ],
     [
-     "Practice before the job site",
-     "Part of the training uses virtual reality. People put on a headset and try tasks in a simulation, where a mistake is safe and they can try again. It builds confidence before they pick up real tools."
+     "What Pocket Jacks does",
+     "This program needed three groups to work as one: WING Workforce, the construction contractor and the VR vendor. Pocket Jacks brought them together and coordinated what each one needed.",
+     "We worked with all three to agree on what success looks like, then developed a program that meets everyone's criteria. From there, we created the workflow and the 8-week training plan that take a student from unskilled worker to skilled worker.",
+     "We also put the processes in place to document each student's progress, so everyone can see what they've learned and what comes next."
     ],
     [
-     "What we do",
-     "Good training needs the same structure as any good project. Pocket Jacks is putting the processes and procedures in place, so the program runs the same way for every group that comes through.",
-     "We're also helping WING document each person's progress from unskilled to skilled. That means clear stages, a clear standard for moving from one stage to the next, and a record that shows what each person has learned."
+     "Practice before the job site",
+     "Part of the training uses virtual reality. Students put on a headset and try tasks in a simulation, where a mistake is safe and they can try again. The construction contractor watches and grades how each student performs."
     ],
     [
      "Why it matters",
@@ -215,12 +211,16 @@
      "WING Workforce"
     ],
     [
+     "Construction contractor",
+     "JF Build"
+    ],
+    [
      "Project management",
      "Pocket Jacks"
     ],
     [
-     "Our focus",
-     "Curriculum design, processes and procedures, progress records"
+     "Program length",
+     "8 weeks"
     ]
    ]
   }
