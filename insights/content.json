@@ -20,7 +20,7 @@
    "date": "January 1, 2027",
    "b": [
     "We're starting a podcast about how projects really go: what works, what goes wrong, and what it costs when nobody is watching.",
-    "The first full episode is “The Biggest Project Mistakes We Saw in 2026.” Until it's posted, you can play the short preview at the top of this page."
+    "The first full episode is \u201cThe Biggest Project Mistakes We Saw in 2026.\u201d Until it's posted, you can play the short preview at the top of this page."
    ]
   },
   {
@@ -47,7 +47,7 @@
    "t": "The quiet signs a project is in trouble",
    "date": "January 1, 2027",
    "b": [
-    "Projects don't usually fail out loud. The status update says “on track” every week, but the finish date keeps moving. The same question comes up in every meeting. A vendor takes a little longer to call back each time.",
+    "Projects don't usually fail out loud. The status update says \u201con track\u201d every week, but the finish date keeps moving. The same question comes up in every meeting. A vendor takes a little longer to call back each time.",
     "None of those feels like an emergency on its own. Together, they usually mean that nobody has the full picture.",
     "We step in, find out where the project really stands, and give you a clear view of what's late, what it's costing, and what needs your decision."
    ]
@@ -160,12 +160,21 @@
    "place": "Wilmington, Delaware",
    "t": "WING Workforce: building a path from first day to skilled worker",
    "sum": "Pocket Jacks is helping a local nonprofit design a curriculum that takes people with little or no experience and prepares them for skilled jobs.",
-   "photos": [],
-   "steps": [
-    "Starting out",
-    "In training",
-    "Skilled",
-    "Working"
+   "photos": [
+    {
+     "src": "wing-vr-practice",
+     "cap": "Practicing in a VR headset while a teammate takes notes"
+    },
+    {
+     "g": "Training with virtual reality",
+     "src": "wing-vr-office",
+     "cap": "Trying the VR system in the office, with the headset view on the screen"
+    },
+    {
+     "g": "Training with virtual reality",
+     "src": "wing-vr-task",
+     "cap": "Reaching for an object inside the simulation"
+    }
    ],
    "body": [
     [
@@ -175,6 +184,10 @@
     [
      "Who it helps",
      "People who are ready to work but haven't had the chance to learn a skill. It also helps employers, who need workers they can count on from the first day."
+    ],
+    [
+     "Practice before the job site",
+     "Part of the training uses virtual reality. People put on a headset and try tasks in a simulation, where a mistake is safe and they can try again. It builds confidence before they pick up real tools."
     ],
     [
      "What we do",
