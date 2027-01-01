@@ -1,0 +1,205 @@
+{
+ "pods": [
+  {
+   "t": "The Biggest Project Mistakes We Saw in 2026",
+   "soon": "First full episode, coming January 1 at 8 PM ET",
+   "d": "Nafis Jackson and a fellow project manager talk about what went wrong in 2026 and what it cost."
+  },
+  {
+   "t": "Why project management matters now",
+   "tag": "Podcast preview, read by an AI voice",
+   "date": "January 1, 2027",
+   "d": "A short look at why busy teams still lose track of their projects, and what changes when one person owns the whole thing.",
+   "audio": "audio/2027-01-01-preview.mp3"
+  }
+ ],
+ "posts": [
+  {
+   "k": "Update",
+   "t": "Our podcast launches January 1",
+   "date": "January 1, 2027",
+   "b": [
+    "We're starting a podcast about how projects really go: what works, what goes wrong, and what it costs when nobody is watching.",
+    "The first full episode is “The Biggest Project Mistakes We Saw in 2026.” Until it's posted, you can play the short preview at the top of this page."
+   ]
+  },
+  {
+   "k": "Blog",
+   "t": "Why project management matters now",
+   "date": "January 1, 2027",
+   "b": [
+    "Most companies have several projects going at once: new software, an office move, a renovation, a few vendors who all need answers. Everyone is working hard. Ask who owns the whole thing, though, and the room gets quiet.",
+    "That's where projects get into trouble. It's rarely one big disaster. It's a decision that waited three weeks, a cost nobody wrote down, or two people who each thought the other one was handling it.",
+    "AI can write a schedule in seconds. It can't get a room of people to agree and then follow up until the work is finished. That part still takes a person, and it's the part we do."
+   ]
+  },
+  {
+   "k": "Update",
+   "t": "New on our site: the Project Health Check",
+   "date": "January 1, 2027",
+   "b": [
+    "Pick one project you're running now and answer 15 quick questions. You'll get a score and see what your project is missing.",
+    "[Take the Project Health Check](/project-health-check)"
+   ]
+  },
+  {
+   "k": "Blog",
+   "t": "The quiet signs a project is in trouble",
+   "date": "January 1, 2027",
+   "b": [
+    "Projects don't usually fail out loud. The status update says “on track” every week, but the finish date keeps moving. The same question comes up in every meeting. A vendor takes a little longer to call back each time.",
+    "None of those feels like an emergency on its own. Together, they usually mean that nobody has the full picture.",
+    "We step in, find out where the project really stands, and give you a clear view of what's late, what it's costing, and what needs your decision."
+   ]
+  },
+  {
+   "k": "Blog",
+   "t": "What an on-call project manager does",
+   "date": "January 1, 2027",
+   "b": [
+    "Plenty of companies need a project manager. Fewer need one 40 hours a week.",
+    "With on-call support, a certified project manager keeps your schedule, budget and vendors moving, and you see where everything stands on one page. When the work slows down, you aren't carrying a full-time salary.",
+    "It works for technology rollouts, process changes, office moves and construction."
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "emmanuel-dining-room",
+   "status": "Project in progress",
+   "place": "Wilmington, Delaware",
+   "t": "Emmanuel Dining Room East: turning a warehouse into a place to eat and get help",
+   "sum": "Pocket Jacks is managing the renovation of an old warehouse at 600 E. 4th Street into a community dining room.",
+   "photos": [
+    {
+     "src": "emmanuel-front",
+     "cap": "Concept image of the finished entrance"
+    },
+    {
+     "g": "The work so far",
+     "src": "emmanuel-demo",
+     "cap": "Clearing out the old warehouse, May 2026"
+    },
+    {
+     "g": "The work so far",
+     "src": "emmanuel-walls",
+     "cap": "A JF Build crew member opening up a wall, May 2026"
+    },
+    {
+     "g": "The work so far",
+     "src": "emmanuel-framing",
+     "cap": "New walls framed inside the warehouse, September 2026"
+    },
+    {
+     "g": "The work so far",
+     "src": "emmanuel-wiring",
+     "cap": "Electrical work under way, September 2026"
+    },
+    {
+     "g": "The work so far",
+     "src": "emmanuel-delivery",
+     "cap": "New siding panels delivered to the site, December 2026"
+    },
+    {
+     "g": "The work so far",
+     "src": "emmanuel-siding",
+     "cap": "The crew working on the outside walls, December 2026"
+    },
+    {
+     "g": "The finished look",
+     "src": "emmanuel-dining-room",
+     "cap": "Concept image of the dining room and kitchen"
+    },
+    {
+     "g": "The finished look",
+     "src": "emmanuel-side",
+     "cap": "Concept image of the finished exterior"
+    }
+   ],
+   "body": [
+    [
+     "What it is",
+     "For years this building was a warehouse. When the work is done, it will have a commercial kitchen, a dining room, accessible restrooms and new heating, plumbing, electrical and fire safety systems."
+    ],
+    [
+     "How it will serve the community",
+     "The Ministry of Caring has served free meals through its Emmanuel Dining Room program since 1979, with no questions asked. Guests include men, women and children, many of them without a home. This building will give them another place to sit down to a meal.",
+     "The City of Wilmington also plans to use the building as a day center. People without housing will be able to come in out of the weather, take care of basic needs, and meet with someone who can connect them to care and services."
+    ],
+    [
+     "What we do",
+     "Pocket Jacks provides project management for JF Build, the general contractor. We run the schedule, line up the trades, track costs and changes, coordinate inspections, and keep everyone working from the same plan."
+    ],
+    [
+     "Where it stands",
+     "The roof, framing and new windows are in, and new siding panels arrived in December. Work continues on the building systems, and the interior finishes come next. We'll add photos here as the building comes together."
+    ]
+   ],
+   "facts": [
+    [
+     "Building owner",
+     "Wilmington Housing Authority"
+    ],
+    [
+     "General contractor",
+     "JF Build"
+    ],
+    [
+     "Project management",
+     "Pocket Jacks"
+    ],
+    [
+     "Meals and services",
+     "Ministry of Caring"
+    ]
+   ]
+  },
+  {
+   "id": "wing-workforce",
+   "status": "Project in progress",
+   "place": "Wilmington, Delaware",
+   "t": "WING Workforce: building a path from first day to skilled worker",
+   "sum": "Pocket Jacks is helping a local nonprofit design a curriculum that takes people with little or no experience and prepares them for skilled jobs.",
+   "photos": [],
+   "steps": [
+    "Starting out",
+    "In training",
+    "Skilled",
+    "Working"
+   ],
+   "body": [
+    [
+     "What it is",
+     "WING Workforce is a nonprofit that helps people build skills and find work. Together we're designing a curriculum that takes someone from little or no experience, through training, and into the workforce as a skilled worker."
+    ],
+    [
+     "Who it helps",
+     "People who are ready to work but haven't had the chance to learn a skill. It also helps employers, who need workers they can count on from the first day."
+    ],
+    [
+     "What we do",
+     "Good training needs the same structure as any good project. Pocket Jacks is putting the processes and procedures in place, so the program runs the same way for every group that comes through.",
+     "We're also helping WING document each person's progress from unskilled to skilled. That means clear stages, a clear standard for moving from one stage to the next, and a record that shows what each person has learned."
+    ],
+    [
+     "Why it matters",
+     "When progress is written down, a worker can show an employer what they can do. WING can see what's working, fix what isn't, and repeat it with the next group."
+    ]
+   ],
+   "facts": [
+    [
+     "Nonprofit partner",
+     "WING Workforce"
+    ],
+    [
+     "Project management",
+     "Pocket Jacks"
+    ],
+    [
+     "Our focus",
+     "Curriculum design, processes and procedures, progress records"
+    ]
+   ]
+  }
+ ]
+}
